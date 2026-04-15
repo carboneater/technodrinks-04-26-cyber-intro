@@ -314,15 +314,22 @@ Source: https://docs.python.org/3.15/library/site.html
 
 ---
 hideInToc: true
+image: qr.png
+layout: image-right
+---
+
+# Sources
+
+- https://www.aquasec.com/blog/trivy-supply-chain-attack-what-you-need-to-know/
+- https://www.paloaltonetworks.com/blog/cloud-security/trivy-supply-chain-attack/
+
+---
+hideInToc: true
 layout: end
 class: text-center
 ---
 
 # Sans plus tarder
 
-Sources:
-
-- https://www.aquasec.com/blog/trivy-supply-chain-attack-what-you-need-to-know/
-- https://www.paloaltonetworks.com/blog/cloud-security/trivy-supply-chain-attack/
 
 <PoweredBySlidev/>
